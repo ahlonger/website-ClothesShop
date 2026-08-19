@@ -4,4 +4,7 @@ function sum(){
 function hieu(){
     return a-b;
 }
+function tich(){
+    return a*b;
+}
 export default sum
